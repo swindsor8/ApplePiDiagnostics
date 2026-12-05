@@ -11,7 +11,7 @@ pytest-cov>=7.1.0       # coverage reporting
 pytest-timeout>=2.4.0   # per-test timeouts
 
 # Linting & formatting
-pylint>=4.1.4
+pylint>=4.1.5
 bandit[sarif]>=1.9.4
 
 # Type checking
