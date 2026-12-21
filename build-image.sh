@@ -270,8 +270,8 @@ PISHRINK="${BUILD_DIR}/pishrink.sh"
 #   1. Pick a commit from https://github.com/Drewsif/PiShrink/commits/master
 #   2. Download it: curl -fsSL "https://raw.githubusercontent.com/Drewsif/PiShrink/<commit>/pishrink.sh" | sha256sum
 #   3. Set both variables below.
-PISHRINK_COMMIT="5f358d03eed4b7334657ee93867826a2b42f112a"
-PISHRINK_SHA256="71026f0c02ac099e588a3eb8f70760c1b680aa8ea3acde61a0141fbaeb68c777"
+PISHRINK_COMMIT="a4b1081257ec211c3893f1980aaee01c2ec936e2"
+PISHRINK_SHA256="1ec856a9ef90847dc28e682571b27b30d157e904b4771a17bb2559fd63fd6fae"
 PISHRINK_URL="https://raw.githubusercontent.com/Drewsif/PiShrink/${PISHRINK_COMMIT}/pishrink.sh"
 
 if [ ! -f "${PISHRINK}" ]; then
