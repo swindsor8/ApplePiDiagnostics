@@ -6,7 +6,7 @@
 #
 # Commit both this file and the regenerated requirements.txt.
 
-PyQt5>=5.15
+PyQt5>=5.15.12
 qrcode
 Pillow
 reportlab
